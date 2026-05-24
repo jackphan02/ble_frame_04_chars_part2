@@ -1,0 +1,1 @@
+# ble_frame_04_chars_part2
